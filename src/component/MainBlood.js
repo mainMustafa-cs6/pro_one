@@ -1,45 +1,45 @@
 import React from "react";
+import InputRowHeader from "./input_row_header";
 
 const MainBlood = () => {
   return (
-    <div className="container">
-      <form action="" method="get">
-        <div className="InputForm">
-          <label htmlFor="FN">First Name</label>
-          <input type="text" name="FirstNameInput" id="FN" />
-        
-      
-          <label htmlFor="LN">Last Name</label>
-          <input type="text" name="LastNameInput" id="LN" />
-      </div>
-
-        <div className="InputForm">
-          <label htmlFor="Em">Email</label>
-          <input type="text" name="EmailInput" id="Em" />
-      
-      
-          <label htmlFor="Age">Age</label>
-          <input type="number" name="AgeInput" id="Age" />
+    <form className="form container">
+  
+      <div className="row">
+        <div className="form mb-3 col-sm-12 col-12 col-md-6">
+          <InputRowHeader
+            textName="First Name"
+            typeInput="text"
+            placeholder="Inter Thie First Name"
+          />
+        </div>
+        <div className="form mb-3 col-sm-12 col-12 col-md-6">
+          <InputRowHeader
+            textName="Last Name"
+            typeInput="text"
+            placeholder="Inter Thie Last Name"
+          />
         </div>
 
-        <div className="InputForm">
-          <label htmlFor="Adderss">Adderss</label>
-          <input type="text" name="AdderssInput" id="Adderss" />
-      
-      
-          <label htmlFor="Phon">Phone Number</label>
-          <input type="number" name="PhonNumberInput" id="Phon" />
+        <div className="form mb-3 col-sm-12 col-12 col-md-6 bacspace">
+          <InputRowHeader textName="Age" typeInput="number" placeholder="Inter Thie Age number" />
         </div>
-        <br />
+        <div className="form mb-3 col-sm-12 col-12 col-md-6">
+          <InputRowHeader textName="Email" typeInput="email" placeholder="mustafa@gmail.com" />
+        </div>
 
-      <div className="btn_button">
-          <input type="button" value="Insert"  />
-          <input type="button" value="Update" />
-          <input type="button" value="Delet" />
-          <input type="button" value="search" />
+        <div className="form mb-3  col-sm-12 col-12 col-md-6">
+          <InputRowHeader textName="Adderss" typeInput="text" placeholder="Inter Thie Adderss" />
+        </div>
+        <div className="form mb-3 col-sm-12 col-12 col-md-6">
+
+          <InputRowHeader  textName="Phone Number"  typeInput="text"  placeholder="+249"  />
+        </div>
+  <div className="form mb-3 col-sm-12 col-12 col-md-6">
+    <input class="btn btn-primary" type="submit" value="Submit"></input>
+  </div>
       </div>
-      </form>
-    </div>
+    </form>
   );
 };
 
